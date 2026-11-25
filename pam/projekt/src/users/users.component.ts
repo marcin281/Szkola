@@ -8,7 +8,7 @@ import { Subscription } from 'rxjs';
     standalone: false
 })
 export class UsersComponent implements OnInit, OnDestroy {
-    usersList: string[]=[];
+    usersList!: string[];
     private usersListSub!: Subscription;
     
     constructor(private uService: UsersService) {}
