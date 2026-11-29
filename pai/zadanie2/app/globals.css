@@ -81,6 +81,23 @@ body {
   padding: 30px 10px;
 }
 
+.health-content { width: 100%; max-width: 900px; margin: 0 auto; padding: 30px 10px 60px; }
+.page-heading, .schedule-heading { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+.page-heading h2 { margin: 4px 0 25px; color: #d0ced6; font-weight: normal; }
+.eyebrow, .schedule-heading span { color: #77727f; font-size: 11px; letter-spacing: 2px; }
+.booking-form { min-height: auto; align-items: stretch; justify-content: flex-start; padding: 25px; background: #100e17; border: 1px solid #292631; }
+.booking-form label, .calendar-fields label { display: flex; flex-direction: column; gap: 8px; color: #85818f; font-size: 11px; letter-spacing: 1px; }
+.booking-form select, .booking-form input { width: 100%; padding: 13px; background: #08070d; border: 1px solid #393542; color: #d0ced6; font: inherit; }
+.calendar-fields { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 15px; margin-top: 5px; }
+.calendar-fields button { align-self: end; grid-column: 1 / -1; }
+.booking-message { margin: 0; color: #d0ced6; font-size: 13px; }
+.schedule { margin-top: 25px; padding: 25px; background: #100e17; border: 1px solid #292631; }
+.schedule h3 { margin: 0; color: #d0ced6; font-weight: normal; font-size: 15px; letter-spacing: 1px; }
+.empty-schedule { color: #77727f; }
+.booking-row { display: grid; grid-template-columns: 1fr 1fr auto; gap: 15px; align-items: center; padding: 15px 0; border-top: 1px solid #292631; color: #a09ca9; }
+.booking-row strong { color: #d0ced6; font-weight: normal; }
+.booking-row button { padding: 6px 10px; font-size: 10px; }
+
 .status-content p { color: #a09ca9; font-size: 15px; }
 .status-content a { transition: transform 3s linear; }
 .status-content a:hover { transform: translateX(80vw); }
@@ -288,4 +305,9 @@ a:hover { transform: translateY(-2px); }
 
 @media (max-width: 600px) {
   .teams-list { grid-template-columns: 1fr; }
+  .page-heading, .schedule-heading { align-items: flex-start; flex-direction: column; }
+  .calendar-fields { grid-template-columns: 1fr 1fr; }
+  .calendar-fields label:first-child { grid-column: 1 / -1; }
+  .booking-row { grid-template-columns: 1fr auto; }
+  .booking-row span { grid-column: 1 / -1; grid-row: 2; }
 }
