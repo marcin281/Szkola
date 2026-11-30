@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1796027439 source:c:\users\admin\desktop\nowy folder\szkola\eas\enum\main.cpp
+	<iostream>
+	<chrono>
+	<thread>
+

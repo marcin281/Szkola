@@ -54,14 +54,14 @@ int main()
                 cout << "Program STANDARD\n";
                 delay(5000);
                 cout << "Koniec STANDARD\n";
-                stan = MENU;
+                stan = IDLE;
                 break;
 
             case BAWELNA:
                 cout << "Program BAWELNA\n";
                 delay(3500);
                 cout << "Koniec BAWELNA\n";
-                stan = MENU;
+                stan = IDLE;
                 break;
         }
     }
