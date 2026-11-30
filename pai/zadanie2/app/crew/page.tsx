@@ -18,6 +18,8 @@ export default function Crew() {
       <Link href="/crew/add">Add crew member</Link>
       <br />
       <Link href="/crew/team">Team member</Link>
+      <br />
+      <Link href="/crew/health">Training booking</Link>
       {crew.map((member, i) => (
         <div className="crew-member" key={i}>
           <p>{member.name}</p>
