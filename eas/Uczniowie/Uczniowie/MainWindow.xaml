@@ -1,0 +1,26 @@
+﻿<Window x:Class="SzkolaWPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Szkoła"
+        Height="500"
+        Width="800">
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TabControl x:Name="zakladki"
+                    Grid.Row="0"/>
+
+        <Button Grid.Row="1"
+                Content="Sortuj"
+                Width="120"
+                Height="35"
+                HorizontalAlignment="Center"
+                Margin="0,10,0,0"
+                Click="Sortuj_Click"/>
+
+    </Grid>
+</Window>
