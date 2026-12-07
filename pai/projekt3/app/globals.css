@@ -1,0 +1,69 @@
+
+@layer components {
+  .obrazy {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 20px;
+  }
+
+  header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 90px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffffff;
+    z-index: 1000;
+  }
+
+  header img {
+    position: absolute;
+    right: 15px;
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+  }
+
+  .obrazy img {
+    width: 300px;
+    height: 300px;
+    margin: 10px;
+    object-fit: cover;
+  }
+}
+
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+  z-index: 1001;
+}
+
+body {
+  margin: 0;
+  padding-top: 90px;
+  padding-bottom: 60px;
+}
+main {
+  position: fixed;
+  top: 90px;       /* wysokość headera */
+  bottom: 60px;    /* wysokość footera */
+  left: 0;
+  right: 0;
+
+  width: 100%;
+  overflow-y: auto;
+  box-sizing: border-box;
+  padding: 20px;
+}
