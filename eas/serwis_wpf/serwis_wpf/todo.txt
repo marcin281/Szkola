@@ -1,0 +1,2 @@
+obsługa plików tekstowych w c#
+klasy w c#

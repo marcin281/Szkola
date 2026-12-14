@@ -1,0 +1,189 @@
+﻿<Window x:Class="SerwisKomputerowyWPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Serwis IT – Rejestracja i wycena zleceń"
+        Height="520"
+        Width="850"
+        MinHeight="520"
+        MinWidth="850"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid Margin="12">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="1.1*"/>
+            <ColumnDefinition Width="0.9*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- LEWA STRONA -->
+        <StackPanel Grid.Row="0"
+                    Grid.Column="0"
+                    Margin="5">
+
+            <GroupBox Header="Dane klienta i urządzenia"
+                      Padding="10"
+                      Margin="0,0,0,8">
+
+                <StackPanel>
+
+                    <TextBlock Text="Imię i nazwisko / Nazwa firmy"/>
+                    <TextBox x:Name="txtKlient"
+                             Height="27"
+                             Margin="0,3,0,8"/>
+
+                    <TextBlock Text="Model sprzętu"/>
+                    <TextBox x:Name="txtModel"
+                             Height="27"
+                             Margin="0,3,0,8"/>
+
+                    <TextBlock Text="Opis zgłoszonej usterki"/>
+                    <TextBox x:Name="txtUsterka"
+                             Height="55"
+                             TextWrapping="Wrap"
+                             AcceptsReturn="True"
+                             VerticalScrollBarVisibility="Auto"
+                             Margin="0,3,0,5"/>
+
+                </StackPanel>
+            </GroupBox>
+
+            <GroupBox Header="Rodzaj klienta"
+                      Padding="8"
+                      Margin="0,0,0,8">
+
+                <StackPanel>
+                    <RadioButton x:Name="rbPrywatny"
+                                 Content="Osoba prywatna (cena standardowa)"
+                                 IsChecked="True"
+                                 GroupName="RodzajKlienta"/>
+
+                    <RadioButton x:Name="rbFirma"
+                                 Content="Firma / Instytucja (rabat 10%)"
+                                 GroupName="RodzajKlienta"/>
+                </StackPanel>
+            </GroupBox>
+
+            <GroupBox Header="Usługi serwisowe"
+                      Padding="8"
+                      Margin="0,0,0,8">
+
+                <StackPanel>
+                    <CheckBox x:Name="chkChlodzenie"
+                              Content="Czyszczenie układu chłodzenia (80 zł)"
+                              Margin="0,2"/>
+
+                    <CheckBox x:Name="chkSystem"
+                              Content="Instalacja systemu operacyjnego (120 zł)"
+                              Margin="0,2"/>
+
+                    <CheckBox x:Name="chkDane"
+                              Content="Odzyskiwanie danych z nośnika (200 zł)"
+                              Margin="0,2"/>
+
+                    <CheckBox x:Name="chkDiagnostyka"
+                              Content="Diagnostyka podzespołów (50 zł)"
+                              Margin="0,2"/>
+                </StackPanel>
+            </GroupBox>
+
+            <GroupBox Header="Tryb realizacji"
+                      Padding="8">
+
+                <StackPanel>
+                    <Slider x:Name="sldPriorytet"
+                            Minimum="1"
+                            Maximum="3"
+                            Value="1"
+                            TickFrequency="1"
+                            IsSnapToTickEnabled="True"
+                            IsMoveToPointEnabled="True"
+                            ValueChanged="sldPriorytet_ValueChanged"/>
+
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                        </Grid.ColumnDefinitions>
+
+                        <TextBlock Text="Priorytet:"
+                                   VerticalAlignment="Center"/>
+
+                        <Label x:Name="lblPriorytet"
+                               Content="Standard (+0%)"
+                               Grid.Column="1"
+                               FontWeight="Bold"/>
+                    </Grid>
+
+                    <TextBlock Text="1 – Standard | 2 – Pilny | 3 – Ekspres"
+                               FontSize="11"
+                               Foreground="Gray"/>
+                </StackPanel>
+            </GroupBox>
+
+        </StackPanel>
+
+        <!-- PRAWA STRONA -->
+        <StackPanel Grid.Row="0"
+                    Grid.Column="1"
+                    Margin="5">
+
+            <GroupBox Header="Wycena zlecenia"
+                      Padding="12"
+                      Margin="0,0,0,10">
+
+                <StackPanel>
+
+                    <TextBlock Text="Szacowany koszt:"
+                               FontSize="16"
+                               HorizontalAlignment="Center"/>
+
+                    <Label x:Name="lblKoszt"
+                           Content="0,00 zł"
+                           FontSize="28"
+                           FontWeight="Bold"
+                           Foreground="DarkGreen"
+                           HorizontalContentAlignment="Center"/>
+
+                    <Button Content="Oblicz koszt"
+                            Height="35"
+                            Margin="0,8,0,5"
+                            Click="ObliczKoszt_Click"/>
+
+                    <Button Content="Zatwierdź zlecenie"
+                            Height="35"
+                            Background="LightGreen"
+                            Click="ZatwierdzZlecenie_Click"/>
+
+                </StackPanel>
+            </GroupBox>
+
+            <GroupBox Header="Lista przyjętych zleceń"
+                      Padding="8"
+                      VerticalAlignment="Stretch">
+
+                <ListBox x:Name="lstZlecenia"
+                         Height="270"
+                         FontSize="12"
+                         ScrollViewer.HorizontalScrollBarVisibility="Auto"/>
+
+            </GroupBox>
+
+        </StackPanel>
+
+        <!-- DOLNY PRZYCISK -->
+        <Button Grid.Row="1"
+                Grid.Column="0"
+                Grid.ColumnSpan="2"
+                Content="Eksportuj raport (.txt)"
+                Height="35"
+                Margin="5,8,5,0"
+                Background="LightBlue"
+                FontWeight="Bold"
+                Click="EksportujRaport_Click"/>
+
+    </Grid>
+</Window>
