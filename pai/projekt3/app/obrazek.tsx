@@ -1,18 +1,9 @@
 import Image from "next/image";
 
-type ObrazekProps = {
-    obraz: string;
-};
-
-export default function Obrazek({ obraz }: ObrazekProps) {
+export default function Obrazek({ obraz }: { obraz: string }) {
     return (
-        <div>
-            <Image
-                src={obraz}
-                alt="Obrazek"
-                height={500}
-                width={500}
-            />
-        </div>
+        <article className="karta">
+            <Image src={obraz} alt="" width={500} height={500} />
+        </article>
     );
 }

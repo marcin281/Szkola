@@ -1,11 +1,11 @@
 import Obrazek from "./obrazek";
-export default function imglist() {
+
+export default function Imglist() {
     return (
         <div className="obrazy">
-            <Obrazek obraz="/image1.jpg"/>
-            <Obrazek obraz="/image2.jpg"/>
-            <Obrazek obraz="/image3.jpg"/>
-            <Obrazek obraz="/image4.jpg"/>
+            {["image1.jpg", "image2.jpg", "image3.jpg", "image4.jpg"].map((obraz) => (
+                <Obrazek key={obraz} obraz={`/${obraz}`} />
+            ))}
         </div>
     );
 }
