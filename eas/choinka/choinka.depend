@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1797839036 source:c:\users\admin\desktop\nowy folder\szkola\eas\choinka\main.cpp
+	<iostream>
+	<cstdlib>
+	<ctime>
+	<windows.h>
+

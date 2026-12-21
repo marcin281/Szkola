@@ -1,8 +1,18 @@
+
 export default function Footer() {
   return (
-    <footer>
-        <p>© 2026 AGDOM</p>
-        <p className="footer-note">strona robocza / wersja 0.5</p>
+    <footer className="site-footer">
+      <div className="footer-inner">
+        <a className="logo" href="#start">
+          AGDOM<span>.</span>
+        </a>
+
+        <p>© 2026 AGDOM. Wszelkie prawa zastrzeżone.</p>
+
+        <a href="#start" className="footer-top">
+          Do góry ↑
+        </a>
+      </div>
     </footer>
   );
 }

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("serwis_wpf")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d34be1aaf5986308b3c372ec9762d90f140f7ff1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+678bc06d0ee4c311e6a89b9cb65bd0b2fe8dfbb9")]
 [assembly: System.Reflection.AssemblyProductAttribute("serwis_wpf")]
 [assembly: System.Reflection.AssemblyTitleAttribute("serwis_wpf")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
